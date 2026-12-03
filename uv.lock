@@ -459,7 +459,7 @@ download = [
 
 [[package]]
 name = "pdm"
-version = "2.29.7"
+version = "2.29.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "argcomplete" },
@@ -485,9 +485,9 @@ dependencies = [
     { name = "unearth" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c1/a0/8771df689a3bc27932641dfba6597309a917c07d5dbd8bbd3203d240017e/pdm-2.29.7.tar.gz", hash = "sha256:cc58224755ef310d2c7f0f0276782b0068da9a7d5bc70da995c1bf55c1a8296a", size = 2740678, upload-time = "2026-11-06T03:37:37.62Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/50/8f/2a8a441cf17b0109fa1e77e5ef461f16bf6343c843acbd80938dfc89b64c/pdm-2.29.8.tar.gz", hash = "sha256:be2299898a4e3eeca88fcc7eb5dfa6e6bc882e619936cad8205710c23ac45305", size = 2750855, upload-time = "2026-11-30T09:01:59.339Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/93/67/6d971f071ddc1dbd6186dc1e656cbdc4980fe98ded9fcee955a425fbc0db/pdm-2.29.7-py3-none-any.whl", hash = "sha256:7bf7bad198176c60eafeed19e625f9a0c8794a626a233a00d2bd1d9c7be31041", size = 310803, upload-time = "2026-11-06T03:37:35.517Z" },
+    { url = "https://files.pythonhosted.org/packages/33/e1/7d404d9989cdcc3aa0f4c70c22d01b6eadc07b69c4e2494160f5e2d38ae6/pdm-2.29.8-py3-none-any.whl", hash = "sha256:8074e77113916332ff39a7a8c466e6478a48de8b000bf3221cf0373cef7b0bf4", size = 313488, upload-time = "2026-11-30T09:01:57.571Z" },
 ]
 
 [[package]]
